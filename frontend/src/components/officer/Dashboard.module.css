@@ -1,0 +1,77 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ─── Sidebar ──────────────────────────────────────────────────────────────── */
+.sidebar {
+  width: 260px;
+  background: #1e429f;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  font-size: 24px;
+}
+.brand strong { display: block; font-size: 16px; }
+.brand small  { display: block; font-size: 11px; opacity: 0.7; }
+
+.nav { flex: 1; padding: 12px 0; overflow-y: auto; }
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 12px 16px;
+  background: transparent;
+  color: rgba(255,255,255,0.75);
+  border-radius: 0;
+  text-align: left;
+  border-left: 3px solid transparent;
+  transition: all 0.15s;
+}
+.navItem:hover { background: rgba(255,255,255,0.08); color: #fff; }
+.navItem.active {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border-left-color: #93c5fd;
+}
+
+.navLabel { font-size: 14px; font-weight: 500; }
+.navDesc  { font-size: 11px; opacity: 0.65; margin-top: 2px; }
+
+/* ─── User box ─────────────────────────────────────────────────────────────── */
+.userBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.userAvatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 15px; flex-shrink: 0;
+}
+.userBox strong { display: block; font-size: 13px; }
+.role { font-size: 11px; opacity: 0.7; }
+.logoutBtn {
+  margin-left: auto; background: rgba(255,255,255,0.1);
+  color: #fff; padding: 6px 10px; font-size: 16px;
+}
+.logoutBtn:hover { background: rgba(255,255,255,0.2); }
+
+/* ─── Main ─────────────────────────────────────────────────────────────────── */
+.main { flex: 1; overflow-y: auto; background: #f9fafb; }
+.content { max-width: 900px; margin: 0 auto; padding: 32px 24px; }

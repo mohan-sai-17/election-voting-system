@@ -1,0 +1,132 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e429f 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px;
+}
+
+.header {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 24px;
+}
+.header span  { font-size: 48px; display: block; margin-bottom: 8px; }
+.header h1    { font-size: 26px; font-weight: 700; }
+.header p     { opacity: 0.8; margin-top: 4px; }
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+/* Success */
+.successIcon { font-size: 56px; text-align: center; margin-bottom: 16px; }
+.card h2 { text-align: center; font-size: 20px; margin-bottom: 8px; }
+.card > p { text-align: center; color: #374151; }
+
+/* Voter profile */
+.voterProfile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #eff6ff;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+.voterPhoto {
+  width: 72px; height: 72px; object-fit: cover;
+  border-radius: 50%; border: 3px solid #1a56db;
+}
+.voterProfile h3 { font-size: 18px; margin-bottom: 4px; }
+.voterProfile p  { font-size: 13px; color: #6b7280; }
+
+/* Elections */
+.electionSection h3 { font-size: 15px; margin-bottom: 12px; }
+.noElection {
+  text-align: center; padding: 24px; color: #6b7280;
+  border: 1px dashed #d1d5db; border-radius: 10px;
+}
+.noElection span { font-size: 32px; display: block; margin-bottom: 8px; }
+.noElection p    { font-weight: 500; }
+.noElection small { font-size: 12px; margin-top: 4px; display: block; }
+
+.electionCard {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px; border: 1px solid #e5e7eb; border-radius: 10px;
+  margin-bottom: 10px;
+}
+.electionCard > div { display: flex; flex-direction: column; gap: 3px; }
+.electionCard strong { font-size: 14px; }
+.electionCard span   { font-size: 12px; color: #6b7280; }
+
+/* Ballot */
+.ballotHeader {
+  text-align: center;
+  border-bottom: 2px solid #1a56db;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+}
+.ballotHeader h2    { font-size: 20px; }
+.ballotHeader p     { font-size: 14px; color: #374151; margin-top: 4px; }
+.ballotHeader small { color: #6b7280; font-size: 12px; }
+
+.voterInfo {
+  background: #eff6ff; padding: 8px 12px; border-radius: 6px;
+  font-size: 13px; margin-bottom: 16px; color: #1e429f;
+}
+
+.instruction { color: #6b7280; font-size: 13px; margin-bottom: 16px; }
+
+.contestantList { display: flex; flex-direction: column; gap: 10px; }
+
+.contestantOption {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px; border: 2px solid #e5e7eb;
+  border-radius: 10px; cursor: pointer; transition: all 0.15s;
+}
+.contestantOption:hover    { border-color: #93c5fd; background: #eff6ff; }
+.optionSelected            { border-color: #1a56db; background: #eff6ff; }
+
+.cPhoto { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.cPhotoPlaceholder {
+  width: 56px; height: 56px; border-radius: 50%; flex-shrink: 0;
+  background: #1a56db; color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 700;
+}
+.cInfo { flex: 1; }
+.cInfo strong { display: block; font-size: 15px; }
+.cInfo span   { display: block; font-size: 12px; color: #6b7280; margin-top: 2px; }
+.cInfo small  { display: block; font-size: 11px; color: #9ca3af; }
+
+.radioCircle {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 2px solid #d1d5db; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.radioDot {
+  width: 12px; height: 12px; border-radius: 50%; background: #1a56db;
+}
+.optionSelected .radioCircle { border-color: #1a56db; }
+
+/* Confirm step */
+.confirmBox { text-align: center; }
+.confirmBox h3 { font-size: 18px; margin-bottom: 8px; }
+.confirmBox > p { color: #6b7280; }
+
+.confirmCandidate {
+  display: flex; align-items: center; gap: 16px; justify-content: center;
+  background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px;
+  padding: 16px; margin: 16px 0; text-align: left;
+}
+.confirmCandidate > div strong { display: block; font-size: 16px; }
+.confirmCandidate > div span   { font-size: 13px; color: #6b7280; }
+
+.warning { color: #92400e; background: #fffbeb; padding: 10px; border-radius: 6px; font-size: 13px; }
