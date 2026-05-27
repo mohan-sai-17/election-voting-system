@@ -84,7 +84,7 @@ cp .env.example .env
 ```
 
 ```env
-MONGODB_URI=mongodb+srv://youruser:yourpassword@cluster0.xxxxx.mongodb.net/voting_db
+MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/voting_db
 JWT_SECRET=your-secret-key
 ```
 
